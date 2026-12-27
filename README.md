@@ -28,7 +28,7 @@ Primary modules:
 ## Prerequisites
 
 - Python 3.10+
-- Ollama installed and model `llama3.2:latest` available.
+- Ollama installed and model `gpt-oss: 20b-cloud` available.
 - virtualenv/uv (optional but recommended)
 
 ## Installation
