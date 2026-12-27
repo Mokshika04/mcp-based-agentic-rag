@@ -5,7 +5,7 @@
 This project implements a simple tool-augmented conversational agent using:
 
 - `fastmcp` for building an MCP tool server
-- `langchain` agents with Ollama LLM (`llama3.2:latest`) on the client side
+- `langchain` agents with Ollama LLM (`gpt-oss: 20b-cloud`) on the client side
 - Local RAG search over documents via a vector store + similarity search
 - Specialty connectors for arXiv, GitHub, news data, and web search
 
